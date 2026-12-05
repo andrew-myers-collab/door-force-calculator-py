@@ -1,0 +1,5 @@
+id,units,width,height,handle_offset,closer_moment,closer_force,dp,limit
+DEMO-C01,SI,0.914,2.134,0.076,12,,0,ADA2010-INT
+DEMO-C02,SI,0.9,2.1,0.07,,10,5,ADA2010-INT
+DEMO-C03,US,36,80,3,,12,0.01,CODE-SET-MOTION
+DEMO-C04,SI,1.0,2.2,0.08,20,,10,NFPA101-EXISTING

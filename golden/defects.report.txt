@@ -1,0 +1,12 @@
+door-force-calculator: 9 doors from golden/defects.input.csv
+DEMO-D01  PASS     17.9 N /  22.2 N  ADA2010-INT      margin   4.3 N
+DEMO-D02  OVER     26.3 N /  22.2 N  ADA2010-INT      margin  -4.0 N  max dp 0.0 Pa  DFC004
+DEMO-D03  PASS     20.9 N /  22.2 N  ADA2010-INT      margin   1.4 N  DFC002
+DEMO-D04  OVER    135.4 N / 133.4 N  CODE-SET-MOTION  margin  -2.0 N  max dp 83.2 Pa
+DEMO-D05  OVER    137.3 N / 133.4 N  CODE-SET-MOTION  margin  -3.8 N  max dp 83.6 Pa
+DEMO-D06  NOCLOSE  -9.3 N / 133.4 N  CODE-SET-MOTION  DFC003 DFC005
+DEMO-D07  CHECK    INP001 handle offset must be between 0 and half the width
+DEMO-D08  CHECK    INP003 give exactly one closer value (moment or force), not negative
+DEMO-D09  CHECK    INP004 unknown or missing limit: ADA2099
+Summary: PASS 2, OVER 3, NOCLOSE 1, CHECK 3
+Planning aid only. A qualified person must measure the door and decide.

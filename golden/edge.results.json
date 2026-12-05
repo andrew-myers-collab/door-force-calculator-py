@@ -1,0 +1,285 @@
+[
+  {
+    "id": "EDGE-01",
+    "limitId": "CUSTOM",
+    "closerN": 20,
+    "pressureN": 0,
+    "totalN": 20,
+    "limitN": 20,
+    "marginN": 0,
+    "ratio": 1,
+    "maxDpPa": 0,
+    "status": "PASS",
+    "findings": [
+      {
+        "id": "DFC002",
+        "severity": "warning",
+        "message": "within 10 percent of the limit; measure the real door"
+      },
+      {
+        "id": "DFC004",
+        "severity": "warning",
+        "message": "the closer alone reaches the limit; no pressure margin"
+      }
+    ]
+  },
+  {
+    "id": "EDGE-02",
+    "limitId": "CUSTOM",
+    "closerN": 20.01699726867225,
+    "pressureN": 2.65070976193644,
+    "totalN": 22.66770703060869,
+    "limitN": 22.2411080763025,
+    "marginN": -0.4265989543061899,
+    "ratio": 1.0191806520090032,
+    "maxDpPa": 2.0900113046972,
+    "status": "OVER",
+    "findings": [
+      {
+        "id": "DFC001",
+        "severity": "error",
+        "message": "force at handle is above the limit"
+      }
+    ]
+  },
+  {
+    "id": "EDGE-03",
+    "limitId": "ADA2010-INT",
+    "closerN": 17.89976133651551,
+    "pressureN": 0,
+    "totalN": 17.89976133651551,
+    "limitN": 22.2411080763025,
+    "marginN": 4.341346739786989,
+    "ratio": 0.8048052855598227,
+    "maxDpPa": 4.0814236971125135,
+    "status": "PASS",
+    "findings": []
+  },
+  {
+    "id": "EDGE-04",
+    "limitId": "CODE-FULL-OPEN",
+    "closerN": 40,
+    "pressureN": 0,
+    "totalN": 40,
+    "limitN": 66.7233242289075,
+    "marginN": 26.7233242289075,
+    "ratio": 0.5994905149325613,
+    "maxDpPa": 25.123358098513833,
+    "status": "PASS",
+    "findings": [
+      {
+        "id": "DFC006",
+        "severity": "info",
+        "message": "the formula gives the force at the start of opening, not at full open"
+      }
+    ]
+  },
+  {
+    "id": "EDGE-05",
+    "limitId": "ADA2010-INT",
+    "closerN": 11.79245283018868,
+    "pressureN": 0,
+    "totalN": 11.79245283018868,
+    "limitN": 22.2411080763025,
+    "marginN": 10.44865524611382,
+    "ratio": 0.5302097714615813,
+    "maxDpPa": 16.608171787637335,
+    "status": "PASS",
+    "findings": [
+      {
+        "id": "INP005",
+        "severity": "warning",
+        "message": "unusual size (width 0.6 to 1.5 m, height 1.8 to 3.0 m); still calculated"
+      }
+    ]
+  },
+  {
+    "id": "EDGE-06",
+    "limitId": "ADA2010-INT",
+    "closerN": null,
+    "pressureN": null,
+    "totalN": null,
+    "limitN": 22.2411080763025,
+    "marginN": null,
+    "ratio": null,
+    "maxDpPa": null,
+    "status": "CHECK",
+    "findings": [
+      {
+        "id": "INP001",
+        "severity": "error",
+        "message": "handle offset must be between 0 and half the width"
+      }
+    ]
+  },
+  {
+    "id": "EDGE,07",
+    "limitId": "ADA2010-INT",
+    "closerN": 11.933174224343674,
+    "pressureN": 0,
+    "totalN": 11.933174224343674,
+    "limitN": 22.2411080763025,
+    "marginN": 10.307933851958825,
+    "ratio": 0.5365368570398817,
+    "maxDpPa": 9.690782149715428,
+    "status": "PASS",
+    "findings": []
+  },
+  {
+    "id": "EDGE-08",
+    "limitId": "ADA2010-INT",
+    "closerN": null,
+    "pressureN": null,
+    "totalN": null,
+    "limitN": 22.2411080763025,
+    "marginN": null,
+    "ratio": null,
+    "maxDpPa": null,
+    "status": "CHECK",
+    "findings": [
+      {
+        "id": "INP002",
+        "severity": "error",
+        "message": "units must be SI or US"
+      },
+      {
+        "id": "INP002",
+        "severity": "error",
+        "message": "width and height must be numbers above 0"
+      },
+      {
+        "id": "INP001",
+        "severity": "error",
+        "message": "handle offset must be between 0 and half the width"
+      },
+      {
+        "id": "INP003",
+        "severity": "error",
+        "message": "give exactly one closer value (moment or force), not negative"
+      }
+    ]
+  },
+  {
+    "id": "EDGE-09",
+    "limitId": "CODE-SET-MOTION",
+    "closerN": 0,
+    "pressureN": -63.82106434367541,
+    "totalN": -63.82106434367541,
+    "limitN": 133.446648457815,
+    "marginN": 197.2677128014904,
+    "ratio": -0.4782515340866762,
+    "maxDpPa": 125.45699432952756,
+    "status": "NOCLOSE",
+    "findings": [
+      {
+        "id": "DFC003",
+        "severity": "warning",
+        "message": "pressure assists more than the closer; the door may not close and latch"
+      },
+      {
+        "id": "DFC005",
+        "severity": "info",
+        "message": "pressure assists opening"
+      }
+    ]
+  },
+  {
+    "id": "EDGE-10",
+    "limitId": "ADA2010-INT",
+    "closerN": null,
+    "pressureN": null,
+    "totalN": null,
+    "limitN": 22.2411080763025,
+    "marginN": null,
+    "ratio": null,
+    "maxDpPa": null,
+    "status": "CHECK",
+    "findings": [
+      {
+        "id": "INP003",
+        "severity": "error",
+        "message": "give exactly one closer value (moment or force), not negative"
+      }
+    ]
+  },
+  {
+    "id": "EDGE-11",
+    "limitId": null,
+    "closerN": null,
+    "pressureN": null,
+    "totalN": null,
+    "limitN": null,
+    "marginN": null,
+    "ratio": null,
+    "maxDpPa": null,
+    "status": "CHECK",
+    "findings": [
+      {
+        "id": "INP004",
+        "severity": "error",
+        "message": "unknown or missing limit: 0"
+      }
+    ]
+  },
+  {
+    "id": "EDGE-12",
+    "limitId": "CODE-SET-MOTION",
+    "closerN": 16,
+    "pressureN": 10.636844057279234,
+    "totalN": 26.636844057279234,
+    "limitN": 133.446648457815,
+    "marginN": 106.80980440053577,
+    "ratio": 0.1996066920009583,
+    "maxDpPa": 110.41493870302759,
+    "status": "PASS",
+    "findings": []
+  },
+  {
+    "id": "EDGE-13",
+    "limitId": "ADA2010-INT",
+    "closerN": null,
+    "pressureN": null,
+    "totalN": null,
+    "limitN": 22.2411080763025,
+    "marginN": null,
+    "ratio": null,
+    "maxDpPa": null,
+    "status": "CHECK",
+    "findings": [
+      {
+        "id": "INP002",
+        "severity": "error",
+        "message": "width and height must be numbers above 0"
+      }
+    ]
+  },
+  {
+    "id": "EDGE-14",
+    "limitId": "ADA2010-INT",
+    "closerN": 50,
+    "pressureN": -425.4737622911694,
+    "totalN": -375.4737622911694,
+    "limitN": 22.2411080763025,
+    "marginN": 397.7148703674719,
+    "ratio": -16.881971932469945,
+    "maxDpPa": 0,
+    "status": "NOCLOSE",
+    "findings": [
+      {
+        "id": "DFC003",
+        "severity": "warning",
+        "message": "pressure assists more than the closer; the door may not close and latch"
+      },
+      {
+        "id": "DFC004",
+        "severity": "warning",
+        "message": "the closer alone reaches the limit; no pressure margin"
+      },
+      {
+        "id": "DFC005",
+        "severity": "info",
+        "message": "pressure assists opening"
+      }
+    ]
+  }
+]

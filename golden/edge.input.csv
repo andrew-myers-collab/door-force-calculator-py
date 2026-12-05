@@ -1,0 +1,16 @@
+ID,Units,Width,Height,Handle_Offset,Closer_Moment,Closer_Force,DP,Limit,Notes
+EDGE-01,SI,0.9,2.1,0.07,,20,0,20,limit equals force
+EDGE-02,US,36,84,3,,4.5,0.01,5,custom lbf limit
+EDGE-03, si ,0.914,2.134,0.076,15,,0, ada2010-int ,lowercase limit
+EDGE-04,SI,0.914,2.134,0.076,,40,0,CODE-FULL-OPEN,full open note
+
+EDGE-05,SI,0.5,2.134,0.076,5,,0,ADA2010-INT,small width
+EDGE-06,SI,0.9,2.1,0.45,10,,0,ADA2010-INT,offset equals half width
+"EDGE,07",SI,0.914,2.134,0.076,10,,0,ADA2010-INT,quoted id
+EDGE-08,XX,0.914,2.134,0.076,10,,0,ADA2010-INT,bad units
+EDGE-09,SI,0.914,2.134,0.076,0,,-60,CODE-SET-MOTION,pressure beats closer
+EDGE-10,SI,0.914,2.134,0.076,abc,,0,ADA2010-INT,bad closer
+EDGE-11,SI,0.914,2.134,0.076,10,,0,0,zero limit
+EDGE-12,SI,0.914,2.134,0.076,,0x10,1e1,CODE-SET-MOTION,js number forms
+EDGE-13,SI,,2.134,0.076,10,,0,ADA2010-INT,missing width
+EDGE-14,SI,0.914,2.134,0.076,,50,-400,ADA2010-INT,over then assisted

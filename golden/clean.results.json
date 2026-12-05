@@ -1,0 +1,54 @@
+[
+  {
+    "id": "DEMO-C01",
+    "limitId": "ADA2010-INT",
+    "closerN": 14.31980906921241,
+    "pressureN": 0,
+    "totalN": 14.31980906921241,
+    "limitN": 22.2411080763025,
+    "marginN": 7.92129900709009,
+    "ratio": 0.6438442284478582,
+    "maxDpPa": 7.447038768674262,
+    "status": "PASS",
+    "findings": []
+  },
+  {
+    "id": "DEMO-C02",
+    "limitId": "ADA2010-INT",
+    "closerN": 10,
+    "pressureN": 5.123493975903614,
+    "totalN": 15.123493975903614,
+    "limitN": 22.2411080763025,
+    "marginN": 7.117614100398885,
+    "ratio": 0.679979339339546,
+    "maxDpPa": 11.94605491279374,
+    "status": "PASS",
+    "findings": []
+  },
+  {
+    "id": "DEMO-C03",
+    "limitId": "CODE-SET-MOTION",
+    "closerN": 53.37865938312599,
+    "pressureN": 2.5244854875585148,
+    "totalN": 55.90314487068451,
+    "limitN": 133.446648457815,
+    "marginN": 77.54350358713049,
+    "ratio": 0.41891756381095285,
+    "maxDpPa": 79.00242731755415,
+    "status": "PASS",
+    "findings": []
+  },
+  {
+    "id": "DEMO-C04",
+    "limitId": "NFPA101-EXISTING",
+    "closerN": 21.73913043478261,
+    "pressureN": 11.956521739130437,
+    "totalN": 33.69565217391305,
+    "limitN": 222.41108076302498,
+    "marginN": 188.71542858911192,
+    "ratio": 0.15150167904545708,
+    "maxDpPa": 167.8347220927118,
+    "status": "PASS",
+    "findings": []
+  }
+]

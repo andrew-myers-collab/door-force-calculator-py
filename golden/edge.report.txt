@@ -1,0 +1,17 @@
+door-force-calculator: 14 doors from golden/edge.input.csv
+EDGE-01   PASS     20.0 N /  20.0 N  CUSTOM           margin   0.0 N  DFC002 DFC004
+EDGE-02   OVER     22.7 N /  22.2 N  CUSTOM           margin  -0.4 N  max dp 2.1 Pa
+EDGE-03   PASS     17.9 N /  22.2 N  ADA2010-INT      margin   4.3 N
+EDGE-04   PASS     40.0 N /  66.7 N  CODE-FULL-OPEN   margin  26.7 N  DFC006
+EDGE-05   PASS     11.8 N /  22.2 N  ADA2010-INT      margin  10.4 N  INP005
+EDGE-06   CHECK    INP001 handle offset must be between 0 and half the width
+EDGE,07   PASS     11.9 N /  22.2 N  ADA2010-INT      margin  10.3 N
+EDGE-08   CHECK    INP002 units must be SI or US; INP002 width and height must be numbers above 0; INP001 handle offset must be between 0 and half the width; INP003 give exactly one closer value (moment or force), not negative
+EDGE-09   NOCLOSE -63.8 N / 133.4 N  CODE-SET-MOTION  DFC003 DFC005
+EDGE-10   CHECK    INP003 give exactly one closer value (moment or force), not negative
+EDGE-11   CHECK    INP004 unknown or missing limit: 0
+EDGE-12   PASS     26.6 N / 133.4 N  CODE-SET-MOTION  margin 106.8 N
+EDGE-13   CHECK    INP002 width and height must be numbers above 0
+EDGE-14   NOCLOSE -375.5 N /  22.2 N  ADA2010-INT      DFC003 DFC004 DFC005
+Summary: PASS 6, OVER 1, NOCLOSE 2, CHECK 5
+Planning aid only. A qualified person must measure the door and decide.

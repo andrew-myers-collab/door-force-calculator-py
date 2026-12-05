@@ -1,0 +1,7 @@
+door-force-calculator: 4 doors from golden/clean.input.csv
+DEMO-C01  PASS     14.3 N /  22.2 N  ADA2010-INT      margin   7.9 N
+DEMO-C02  PASS     15.1 N /  22.2 N  ADA2010-INT      margin   7.1 N
+DEMO-C03  PASS     55.9 N / 133.4 N  CODE-SET-MOTION  margin  77.5 N
+DEMO-C04  PASS     33.7 N / 222.4 N  NFPA101-EXISTING  margin 188.7 N
+Summary: PASS 4, OVER 0, NOCLOSE 0, CHECK 0
+Planning aid only. A qualified person must measure the door and decide.
